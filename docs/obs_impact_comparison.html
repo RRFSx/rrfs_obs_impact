@@ -48,7 +48,7 @@ legend{font-weight:750;padding:0 6px}.experiment-select{width:100%;margin-bottom
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
-const DEFAULT_ROOT=['localhost','127.0.0.1','[::1]'].includes(location.hostname)?new URL('../data/',location.href).href:'https://raw.githubusercontent.com/LiaofanLin-NOAA/rrfs_obs_impact/main/data/';
+const DEFAULT_ROOT=['localhost','127.0.0.1','[::1]'].includes(location.hostname)?new URL('../data/',location.href).href:'https://raw.githubusercontent.com/rrfsx/rrfs_obs_impact/main/data/';
 const HOUR=3600000;
 let experiments=[],activeController=null,generation=0,lastComparison=null;
 function previousDay(now=new Date()){return new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate())-24*HOUR).toISOString().slice(0,10)}
